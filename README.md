@@ -1,5 +1,7 @@
 # PURE: Policy-guided Unbiased REpresentations for structure-constrained molecular generation
 
+[![Paper](https://img.shields.io/badge/Journal_of_Cheminformatics-10.1186%2Fs13321--025--01090--5-2ea44f)](https://doi.org/10.1186/s13321-025-01090-5) [![Project page](https://img.shields.io/badge/Project_page-ramanlab.github.io-ee2128)](https://ramanlab.github.io/software/pure/)
+
 PURE uses:
 1. A Graph Isomorphism Network (GIN) to encode molecular structures as graphs.
 2. Template-based molecular simulations, extracted from the USPTO-MIT reaction database, which constrain exploration to chemically valid, synthesizable reactions.
@@ -324,13 +326,26 @@ trainer.save("output/my_experiment")
 
 ## Citation
 
+If you use PURE in your work, please cite:
+
+> Abhor Gupta, Barathi Lenin, Sean Current, Rohit Batra, Balaraman Ravindran, Karthik Raman, Srinivasan Parthasarathy (2025). PURE: Policy-guided Unbiased REpresentations for structure-constrained molecular generation. *Journal of Cheminformatics* **17**:156. [doi:10.1186/s13321-025-01090-5](https://doi.org/10.1186/s13321-025-01090-5)
+
 ```bibtex
-@article{gupta2025pure,
-  title={PURE: Policy-guided Unbiased REpresentations for structure-constrained molecular generation},
-  author={Gupta, Abhor and Lenin, Bhargav and Current, Sean and Batra, Ritwik and Ravindran, Balaraman and Raman, Karthik and Parthasarathy, Srinivasan},
-  journal={bioRxiv},
-  year={2025},
-  doi={10.1101/2025.05.21.655002}
+@article{Gupta2025PURE,
+  author  = {Abhor Gupta and Barathi Lenin and Sean Current and Rohit Batra and Balaraman Ravindran and Karthik Raman and Srinivasan Parthasarathy},
+  title   = {PURE: Policy-guided Unbiased REpresentations for structure-constrained molecular generation},
+  journal = {Journal of Cheminformatics},
+  year    = {2025},
+  volume  = {17},
+  pages   = {156},
+  doi     = {10.1186/s13321-025-01090-5}
 }
 ```
 
+An earlier version was posted as a preprint: [bioRxiv 10.1101/2025.05.21.655002](https://doi.org/10.1101/2025.05.21.655002).
+
+## Learn more
+
+- **Project page:** [ramanlab.github.io/software/pure](https://ramanlab.github.io/software/pure/): an overview, how others have used it, and related publications
+- **Preprint (bioRxiv):** https://www.biorxiv.org/content/10.1101/2025.05.21.655002v1
+- **Lab:** [Computational Systems Biology Lab, IIT Madras](https://ramanlab.github.io/)

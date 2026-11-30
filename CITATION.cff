@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "PURE"
+type: software
+abstract: "Generate novel, synthesizable molecules that stay close to a target structure while optimising a property, using reinforcement learning that never sees the scoring metric."
+authors:
+  - given-names: "Abhor"
+    family-names: "Gupta"
+  - given-names: "Barathi"
+    family-names: "Lenin"
+  - given-names: "Sean"
+    family-names: "Current"
+  - given-names: "Rohit"
+    family-names: "Batra"
+  - given-names: "Balaraman"
+    family-names: "Ravindran"
+  - given-names: "Karthik"
+    family-names: "Raman"
+  - given-names: "Srinivasan"
+    family-names: "Parthasarathy"
+repository-code: "https://github.com/WSAI-IITM/ReactionRL"
+url: "https://ramanlab.github.io/software/pure/"
+preferred-citation:
+  type: article
+  title: "PURE: Policy-guided Unbiased REpresentations for structure-constrained molecular generation"
+  authors:
+    - given-names: "Abhor"
+      family-names: "Gupta"
+    - given-names: "Barathi"
+      family-names: "Lenin"
+    - given-names: "Sean"
+      family-names: "Current"
+    - given-names: "Rohit"
+      family-names: "Batra"
+    - given-names: "Balaraman"
+      family-names: "Ravindran"
+    - given-names: "Karthik"
+      family-names: "Raman"
+    - given-names: "Srinivasan"
+      family-names: "Parthasarathy"
+  journal: "Journal of Cheminformatics"
+  year: 2025
+  volume: "17"
+  start: "156"
+  doi: "10.1186/s13321-025-01090-5"
+
